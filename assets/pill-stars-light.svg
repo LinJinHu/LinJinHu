@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="30" viewBox="0 0 84 30" fill="none">
+  <rect x="0.5" y="0.5" width="83" height="29" rx="14.5" fill="#FFFAF0" stroke="#C26F21" stroke-opacity="0.28"/>
+  <g stroke="#C26F21" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(15 8)">
+    <path d="M7 1.2L8.7 4.7L12.6 5.2L9.8 7.9L10.5 11.8L7 9.9L3.5 11.8L4.2 7.9L1.4 5.2L5.3 4.7Z"/>
+  </g>
+  <text x="36" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.2" fill="#13293D">Stars</text>
+</svg>
