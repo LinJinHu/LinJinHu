@@ -7,29 +7,11 @@
 </div>
 
 <div align="center">
-  <a href="mailto:llihu9900@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg" />
-      <img alt="Email" src="./assets/pill-email-light.svg" height="30" />
-    </picture>
-  </a>
+  <a href="mailto:llihu9900@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg" /><img alt="Email" src="./assets/pill-email-light.svg" height="30" /></picture></a>
   &nbsp;
-  <a href="https://github.com/LinJinHu?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repos-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-repos-light.svg" />
-      <img alt="Repositories" src="./assets/pill-repos-light.svg" height="30" />
-    </picture>
-  </a>
+  <a href="https://github.com/LinJinHu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-repos-light.svg" /><img alt="Repositories" src="./assets/pill-repos-light.svg" height="30" /></picture></a>
   &nbsp;
-  <a href="https://github.com/LinJinHu?tab=stars">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-stars-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-stars-light.svg" />
-      <img alt="Stars" src="./assets/pill-stars-light.svg" height="30" />
-    </picture>
-  </a>
+  <a href="https://github.com/LinJinHu?tab=stars"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-stars-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-stars-light.svg" /><img alt="Stars" src="./assets/pill-stars-light.svg" height="30" /></picture></a>
 </div>
 
 <br />
