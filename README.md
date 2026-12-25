@@ -22,12 +22,6 @@ Currently spending most of my time with **TypeScript**, **Python**, and **AI age
 
 <br />
 
-### Selected Work
-
-- **[paseo-prompt-manager](https://github.com/LinJinHu/paseo-prompt-manager)** — Markdown prompt library for Paseo with version history, searchable attachments, imports, and optional Git sync. `TypeScript`
-
-<br />
-
 <!-- After pushing to LinJinHu/LinJinHu, run "Generate Contribution Snake" once in the Actions tab -->
 <div align="center">
   <picture>
