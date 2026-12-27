@@ -24,11 +24,10 @@ I built [**Scout**](https://github.com/LinJinHu/scout) to help coding agents com
 
 <br />
 
-<!-- After pushing to LinJinHu/LinJinHu, run "Generate Contribution Snake" once in the Actions tab -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LinJinHu/LinJinHu/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LinJinHu/LinJinHu/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/LinJinHu/LinJinHu/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="./assets/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
