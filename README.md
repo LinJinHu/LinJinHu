@@ -20,6 +20,8 @@ I'm **Jinhu Lin** (`@LinJinHu`), a developer building clean, practical software 
 
 Currently spending most of my time with **TypeScript**, **Python**, and **AI agents** — exploring how small, well-crafted tools can make everyday engineering calmer and faster.
 
+I built [**Scout**](https://github.com/LinJinHu/scout) to help coding agents compare how other projects solve a problem and turn the trickiest case into a test.
+
 <br />
 
 <!-- After pushing to LinJinHu/LinJinHu, run "Generate Contribution Snake" once in the Actions tab -->
